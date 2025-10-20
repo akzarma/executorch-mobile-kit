@@ -5,8 +5,7 @@ This creates an actual working model that can run on device
 """
 
 import torch
-from transformers import AutoModel, AutoTokenizer
-from optimum.exporters import TasksManager
+from transformers import AutoTokenizer
 from optimum.onnxruntime import ORTModelForCausalLM
 import os
 
