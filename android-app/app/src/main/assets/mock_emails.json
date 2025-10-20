@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "subject": "Your Amazon.com order #123-4567890-1234567",
+    "body": "Hello,\n\nYour order has been shipped!\n\nOrder Total: $89.99\nDelivery Date: October 22, 2025\n\nItems Ordered:\n- Wireless Mouse (Logitech MX Master 3S) - $89.99\n\nThank you for shopping with us!\nAmazon.com",
+    "timestamp": "2025-10-20T08:30:00Z",
+    "sender": "auto-confirm@amazon.com"
+  },
+  {
+    "id": 2,
+    "subject": "Receipt from Uber - Oct 20",
+    "body": "Thanks for riding with Uber!\n\nTrip from 123 Main St to 456 Oak Ave\nDate: October 20, 2025 at 2:15 PM\n\nFare: $18.50\nPayment: Visa ending in 1234\n\nDriver: John (5.0 stars)\n\nRate your ride at uber.com",
+    "timestamp": "2025-10-20T14:20:00Z",
+    "sender": "uber.receipts@uber.com"
+  },
+  {
+    "id": 3,
+    "subject": "Your Starbucks Receipt",
+    "body": "Thank you for visiting Starbucks!\n\nStore: Starbucks - Downtown\nDate: Oct 20, 2025 10:45 AM\n\nItems:\n- Grande Latte - $5.95\n- Chocolate Croissant - $3.95\n\nSubtotal: $9.90\nTax: $0.89\nTotal: $10.79\n\nPaid with: Card ending in 5678\n\nEarn stars with every purchase!",
+    "timestamp": "2025-10-20T10:50:00Z",
+    "sender": "receipts@starbucks.com"
+  },
+  {
+    "id": 4,
+    "subject": "Netflix - Your monthly bill",
+    "body": "Hi there,\n\nYour Netflix subscription has been renewed.\n\nPlan: Premium (4K + 4 Screens)\nAmount: $22.99\nBilling Date: October 20, 2025\nNext Billing: November 20, 2025\n\nPayment Method: Mastercard ending in 9012\n\nEnjoy unlimited streaming!\nThe Netflix Team",
+    "timestamp": "2025-10-20T00:05:00Z",
+    "sender": "info@account.netflix.com"
+  },
+  {
+    "id": 5,
+    "subject": "Payment Received - Spotify Premium",
+    "body": "Thanks for being a Spotify Premium member!\n\nSubscription: Spotify Premium Individual\nAmount Paid: $10.99\nDate: October 20, 2025\n\nYour subscription is active through November 20, 2025.\n\nKeep enjoying ad-free music!\nSpotify",
+    "timestamp": "2025-10-20T06:15:00Z",
+    "sender": "noreply@spotify.com"
+  },
+  {
+    "id": 6,
+    "subject": "Whole Foods Market - Receipt",
+    "body": "Thank you for shopping at Whole Foods!\n\nStore #2345 - San Francisco, CA\nDate: 10/20/2025 7:30 PM\n\nGroceries & Essentials\nTotal Items: 12\n\nSubtotal: $67.34\nTax: $5.89\nTotal: $73.23\n\nPayment: Amazon Prime Visa ****1234\n\nYou saved $8.50 with Prime discounts today!",
+    "timestamp": "2025-10-20T19:35:00Z",
+    "sender": "receipts@wholefoods.com"
+  },
+  {
+    "id": 7,
+    "subject": "GitHub Pro Subscription Receipt",
+    "body": "Hello Developer,\n\nYour GitHub Pro subscription has been renewed.\n\nSubscription: GitHub Pro\nPrice: $4.00/month\nBilling Date: October 20, 2025\nPayment Method: Visa ending in 4321\n\nInvoice: INV-2025-10-20-001\n\nThank you for supporting open source!\nGitHub",
+    "timestamp": "2025-10-20T01:00:00Z",
+    "sender": "billing@github.com"
+  },
+  {
+    "id": 8,
+    "subject": "Your Chipotle receipt",
+    "body": "Thanks for choosing Chipotle!\n\nLocation: Chipotle - Market Street\nOrder #: 4567\nDate: Oct 20, 2025 at 12:30 PM\n\nBurrito Bowl - $11.50\nChips & Guac - $4.50\nDrink - $3.25\n\nSubtotal: $19.25\nTax: $1.73\nTotal: $20.98\n\nPaid with Apple Pay\n\nEnjoy your meal!",
+    "timestamp": "2025-10-20T12:35:00Z",
+    "sender": "orders@chipotle.com"
+  },
+  {
+    "id": 9,
+    "subject": "Adobe Creative Cloud - Payment Confirmation",
+    "body": "Thank you for your payment!\n\nAdobe Creative Cloud All Apps\nAmount: $54.99\nBilling Period: October 20 - November 20, 2025\nPayment Method: Amex ending in 3456\n\nYour subscription is active.\n\nAdobe Team",
+    "timestamp": "2025-10-20T02:30:00Z",
+    "sender": "message@adobe.com"
+  },
+  {
+    "id": 10,
+    "subject": "DoorDash Order Delivered",
+    "body": "Your order has been delivered!\n\nRestaurant: Thai Basil Kitchen\nDelivered: Oct 20, 2025 at 6:45 PM\n\nPad Thai - $14.95\nSpring Rolls (4pc) - $6.95\n\nSubtotal: $21.90\nDelivery Fee: $3.99\nService Fee: $2.50\nDriver Tip: $5.00\nTotal: $33.39\n\nPaid with Visa ****7890\n\nRate your experience!",
+    "timestamp": "2025-10-20T18:50:00Z",
+    "sender": "no-reply@doordash.com"
+  },
+  {
+    "id": 11,
+    "subject": "Apple iCloud Storage - Payment Receipt",
+    "body": "Receipt from Apple\n\niCloud+ 200GB Storage Plan\nAmount Charged: $2.99\nDate: October 20, 2025\n\nBilled to: Apple Card ending in 1111\n\nNext billing date: November 20, 2025\n\nApple Services",
+    "timestamp": "2025-10-20T03:00:00Z",
+    "sender": "no_reply@email.apple.com"
+  },
+  {
+    "id": 12,
+    "subject": "Your Daily Newsletter - Tech Updates",
+    "body": "Good morning!\n\nHere are today's top tech stories:\n\n1. Samsung announces new AI features\n2. Google releases updated search algorithm\n3. Meta unveils new VR headset\n4. Tesla stock rises 5%\n\nRead more at technews.com\n\nStay informed!\nTech Daily Newsletter",
+    "timestamp": "2025-10-20T07:00:00Z",
+    "sender": "newsletter@technews.com"
+  },
+  {
+    "id": 13,
+    "subject": "LinkedIn: You have 3 new notifications",
+    "body": "Hi there,\n\nYou have new activity on LinkedIn:\n\n- Sarah Johnson viewed your profile\n- New job matches for Senior Engineer\n- 2 people endorsed you for Python\n\nCheck your notifications at linkedin.com\n\nLinkedIn",
+    "timestamp": "2025-10-20T09:00:00Z",
+    "sender": "notifications@linkedin.com"
+  },
+  {
+    "id": 14,
+    "subject": "Disney+ Monthly Subscription",
+    "body": "Thank you for being a Disney+ subscriber!\n\nSubscription: Disney+ (No Ads)\nAmount: $13.99\nBilling Date: October 20, 2025\nNext Billing: November 20, 2025\n\nPayment: Discover ending in 2468\n\nWatch the latest Marvel, Star Wars, and Pixar content!\n\nDisney+ Team",
+    "timestamp": "2025-10-20T04:00:00Z",
+    "sender": "do-not-reply@disneyplus.com"
+  },
+  {
+    "id": 15,
+    "subject": "Reminder: Team Meeting Tomorrow",
+    "body": "Hi Team,\n\nReminder about our quarterly planning meeting:\n\nDate: October 21, 2025\nTime: 10:00 AM - 11:30 AM\nLocation: Conference Room B / Zoom link\n\nAgenda:\n- Q4 Review\n- Q1 2026 Planning\n- Budget Discussion\n\nPlease review the attached documents before the meeting.\n\nSee you tomorrow!\nManagement",
+    "timestamp": "2025-10-20T16:00:00Z",
+    "sender": "team@company.com"
+  },
+  {
+    "id": 16,
+    "subject": "Target Order Confirmation",
+    "body": "Thanks for your order!\n\nOrder Number: 987-654-3210\nOrder Date: October 20, 2025\n\nHousehold Items\n- Laundry Detergent (Tide) - $18.99\n- Paper Towels (Bounty, 6-pack) - $24.99\n- Kitchen Sponges - $5.99\n\nSubtotal: $49.97\nTax: $4.50\nTotal: $54.47\n\nPaid with Target RedCard ****5555\nSaved: $5.50\n\nPick up at: Target - Bay Area Store\nReady: October 21, 2025",
+    "timestamp": "2025-10-20T11:00:00Z",
+    "sender": "orders@target.com"
+  },
+  {
+    "id": 17,
+    "subject": "Costco Photo: Your order is ready!",
+    "body": "Your photo prints are ready for pickup!\n\nOrder #: PHOTO-123456\nItems: 25 Photo Prints (4x6)\nTotal: $7.50\n\nPick up at: Costco Warehouse #245\nPhoto Center Hours: 10 AM - 8 PM\n\nThank you for using Costco Photo!",
+    "timestamp": "2025-10-20T13:00:00Z",
+    "sender": "costcophoto@costco.com"
+  },
+  {
+    "id": 18,
+    "subject": "Reddit Premium - Subscription Active",
+    "body": "Thanks for supporting Reddit!\n\nReddit Premium Monthly\nAmount: $5.99\nBilling Date: October 20, 2025\n\nBenefits:\n- Ad-free browsing\n- 700 coins per month\n- Premium badge\n\nPayment: PayPal\n\nEnjoy your premium experience!\nReddit",
+    "timestamp": "2025-10-20T05:00:00Z",
+    "sender": "noreply@reddit.com"
+  }
+]
+

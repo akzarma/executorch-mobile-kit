@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // PyTorch/ExecuTorch Maven repo
+        maven {
+            url 'https://ossci-android.s3.amazonaws.com/maven'
+        }
+    }
+}
+
+rootProject.name = "EmailFinanceExtractor"
+include ':app'
+
+
